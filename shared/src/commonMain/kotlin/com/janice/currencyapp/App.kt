@@ -19,10 +19,12 @@ import org.jetbrains.compose.resources.painterResource
 import currencyapp.shared.generated.resources.Res
 import currencyapp.shared.generated.resources.compose_multiplatform
 
+import com.janice.currencyapp.ui.theme.AppTheme
+
 @Composable
 @Preview
 fun App() {
-    MaterialTheme {
+    AppTheme {
         var showContent by remember { mutableStateOf(false) }
         Column(
             modifier = Modifier
